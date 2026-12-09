@@ -6,7 +6,7 @@ An end-to-end Azure Data Engineering project that demonstrates how transactional
 The project follows a **Medallion Architecture** with separate Bronze, Silver, and Gold layers to provide a structured and scalable approach to data processing.
 
 
-..
+
 ## 📌 Project Overview
 
 This project simulates a financial data platform where data from an **Azure SQL Database** is extracted through Azure Data Factory and stored in Azure Data Lake Storage Gen2.
